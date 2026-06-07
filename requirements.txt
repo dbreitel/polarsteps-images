@@ -1,0 +1,3 @@
+polarsteps-api @ git+https://github.com/remuzel/polarsteps-api.git
+python-dotenv
+requests
